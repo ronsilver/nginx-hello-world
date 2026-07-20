@@ -1,0 +1,14 @@
+apiVersion: v2
+name: nginx-hello-world
+description: NGINX Hello World - A simple nginx server serving "Hello World!"
+type: application
+version: 1.0.0
+appVersion: "1.0.0"
+keywords:
+  - nginx
+  - hello-world
+  - web
+home: https://github.com/silver/nginx-hello-world
+sources:
+  - https://github.com/silver/nginx-hello-world
+maintainers: []
