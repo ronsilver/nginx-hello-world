@@ -1,0 +1,11 @@
+.git/
+.gitignore
+.gitattributes
+*.md
+docs/
+charts/
+deploy/
+.github/
+.idea/
+.vscode/
+.DS_Store
