@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Python (por si hay scripts aux)
+__pycache__/
+*.pyc
+.env
+
+# Helm charts dependencies (a futuro si se usan)
+charts/**/charts/
