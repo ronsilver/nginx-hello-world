@@ -21,4 +21,4 @@ __pycache__/
 charts/**/charts/
 
 # Plans and internal docs
-docs/
+docs/plans
