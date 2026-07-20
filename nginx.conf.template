@@ -1,6 +1,5 @@
-user nginx;
 worker_processes auto;
-pid /run/nginx.pid;
+pid /tmp/nginx.pid;
 worker_rlimit_nofile 8192;
 
 events {
