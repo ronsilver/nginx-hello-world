@@ -1,0 +1,26 @@
+apiVersion: 2021-10-01
+location: {{LOCATION}}
+name: nginx-hello-world
+properties:
+  containers:
+    - name: nginx-hello-world
+      properties:
+        image: {{IMAGE_URI}}
+        ports:
+          - port: 8080
+            protocol: TCP
+        resources:
+          requests:
+            cpu: 0.5
+            memoryInGB: 1.0
+        environmentVariables:
+          - name: PORT
+            value: "8080"
+  osType: Linux
+  restartPolicy: Always
+  ipAddress:
+    type: Public
+    ports:
+      - port: 8080
+        protocol: TCP
+type: Microsoft.ContainerInstance/containerGroups
