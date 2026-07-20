@@ -19,3 +19,6 @@ __pycache__/
 
 # Helm charts dependencies (a futuro si se usan)
 charts/**/charts/
+
+# Plans and internal docs
+docs/
